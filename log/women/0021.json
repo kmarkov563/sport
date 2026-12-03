@@ -3,7 +3,7 @@
   "planId": "0021",
   "athlete": "women",
   "createdAt": "2026-11-30T09:00:00+04:00",
-  "updatedAt": "2026-11-30T09:00:00+04:00",
+  "updatedAt": "2026-12-03T09:00:00+04:00",
   "schedule": {
     "kind": "fixed_weekdays",
     "weekdays": [
@@ -19,6 +19,7 @@
     {
       "sessionId": "W-0021-S01",
       "globalNumber": 60,
+      "performedAt": "2026-12-02",
       "recommendedIntervalAfterPreviousHours": 72,
       "estimatedDurationMinutes": 70,
       "focus": "Тяжёлый ягодичный мост и присед",
@@ -181,14 +182,22 @@
                 {
                   "weight": 5,
                   "unit": "kg_per_hand",
-                  "reps": 13,
-                  "sets": 2,
+                  "reps": 11,
+                  "sets": 1,
+                  "rir": 2
+                },
+                {
+                  "weight": 5,
+                  "unit": "kg_per_hand",
+                  "reps": 10,
+                  "sets": 1,
                   "rir": 2
                 }
               ]
             }
           ],
-          "note": "Руки до конца, до уровня плеч в каждом повторе. Как только амплитуда укорачивается — подход закончен."
+          "note": "Руки до конца, до уровня плеч в каждом повторе. Как только амплитуда укорачивается — подход закончен.",
+          "postNotes": "По плану 5 кг × 14, 13, 13 — сделала 5 кг × 14, 11, 10."
         },
         {
           "name": "Сгибание рук со штангой",
@@ -201,13 +210,14 @@
                 {
                   "weight": 10,
                   "unit": "kg",
-                  "reps": 14,
+                  "reps": 12,
                   "sets": 2,
                   "rir": 2
                 }
               ]
             }
-          ]
+          ],
+          "postNotes": "По плану 10 кг × 14 × 2 — сделала 10 кг × 12 × 2."
         }
       ]
     },
