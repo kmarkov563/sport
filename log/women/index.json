@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "athlete": "women",
-  "activePlanId": "0022",
-  "currentSessionId": "W-0022-S02",
-  "nextGlobalNumber": 66,
-  "updatedAt": "2026-12-11T09:00:00+04:00",
+  "activePlanId": "0023",
+  "currentSessionId": "W-0023-S01",
+  "nextGlobalNumber": 69,
+  "updatedAt": "2026-12-11T15:40:00+04:00",
   "plans": [
     {
       "planId": "0001",
@@ -218,11 +218,21 @@
     {
       "planId": "0022",
       "file": "0022.json",
+      "status": "completed",
+      "sessionIds": [
+        "W-0022-S01"
+      ]
+    },
+    {
+      "planId": "0023",
+      "file": "0023.json",
       "status": "active",
       "sessionIds": [
-        "W-0022-S01",
-        "W-0022-S02",
-        "W-0022-S03"
+        "W-0023-S01",
+        "W-0023-S02",
+        "W-0023-S03",
+        "W-0023-S04",
+        "W-0023-S05"
       ]
     }
   ]
