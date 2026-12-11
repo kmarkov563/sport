@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "athlete": "women",
   "activePlanId": "0022",
-  "currentSessionId": "W-0022-S01",
+  "currentSessionId": "W-0022-S02",
   "nextGlobalNumber": 66,
-  "updatedAt": "2026-12-08T09:00:00+04:00",
+  "updatedAt": "2026-12-11T09:00:00+04:00",
   "plans": [
     {
       "planId": "0001",
